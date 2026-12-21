@@ -167,7 +167,7 @@ main p a:not(.btn),main li a:not(.btn),.lede a{text-decoration:underline;text-un
 .swatch code{color:var(--text);font-size:.95rem}
 .swatch span:last-child{color:var(--muted);font-size:.9rem}
 .usage{color:var(--muted);margin-top:1.25rem;padding-left:1.2rem}
-.slides{display:grid;grid-template-columns:repeat(8,1fr);gap:.75rem}
+.slides{display:grid;grid-template-columns:repeat(6,1fr);gap:.75rem}
 .slides figure{margin:0}
 .slides img{border-radius:12px;border:1px solid var(--line)}
 .slides figcaption{color:var(--muted);font-size:.8rem;margin-top:.4rem;text-align:center}
